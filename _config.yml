@@ -22,7 +22,9 @@ author: Garrett Kucharski
 navbar-links:
   About Me: "aboutme"
   Resources:
-  Photography: "https://www.instagram.com/cyynoh/"
+  Affiliations: 
+    - UP Wildlife Rehabilitation: "https://www.facebook.com/UPwildlifeRehab/"
+    - Keweenaw Wild Bird REC: "https://www.facebook.com/KWBREC/"
 
 
 #####################################
@@ -85,7 +87,7 @@ share-links-active:
 
 # How to display the link to your website in the footer
 # Remove this if you don't want a link in the footer
-url-pretty: "MyWebsite.com"
+url-pretty: "gjkuchar.github.com"
 
 # Add the website title to the title of every page
 title-on-all-pages: false
